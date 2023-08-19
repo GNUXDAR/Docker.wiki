@@ -42,7 +42,7 @@
     $ docker compose up -d
     $ docker run -it --rm -v $(pwd):/app vuejs
 
-## Coamndos dentro del contenedor
+## Comandos dentro del contenedor
 
     $ vue create basic-vue
     $ cd basic-vue/
