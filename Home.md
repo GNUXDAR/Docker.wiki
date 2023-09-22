@@ -8,7 +8,7 @@ Welcome to the Docker wiki!
 
 [Cómo crear un proyecto desde cero con Vue.js](https://github.com/GNUXDAR/Docker/wiki/Como-crear-un-proyecto-desde-Cero-con-Vue.js) 
 
-[Cómo levantar un proyecto antiguo de laravel 5.7](https://github.com/GNUXDAR/Docker/wiki/Como-levantar-un-proyecto-antiguo-de-laravel) 
+[Cómo levantar un proyecto antiguo de laravel 5.7](https://github.com/GNUXDAR/Docker/wiki/C%C3%B3mo-levantar-un-proyecto-antiguo-de-laravel) 
 
 [Trabajando con imagenes Docker](https://github.com/GNUXDAR/Docker/wiki/Trabajando-con-imagenes-docker)  
 
